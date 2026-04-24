@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat code coverage">
+        <Configuration>
+          <Format>cobertura</Format>
+          <Include>[Application]*,[Api]*,[Domain]*,[Infrastructure]*</Include>
+          <Exclude>[Api]Microsoft.AspNetCore.OpenApi.Generated.*</Exclude>
+          <ExcludeByFile>**/obj/**/*.cs,**/OpenApiXmlCommentSupport.generated.cs,**/Infrastructure/Migrations/**/*.cs</ExcludeByFile>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>
